@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The H0 Advent Calendar</title>
+<meta name="description" content="24 proposed solutions to the Hubble tension, one behind each door until Christmas Eve: their best fit and Bayesian evidence against ΛCDM on CMB, BAO, supernova and SH0ES data.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aarhus Cosmology">
+<meta property="og:title" content="The H0 Advent Calendar">
+<meta property="og:description" content="24 proposed solutions to the Hubble tension, one behind each door until Christmas Eve: their best fit and Bayesian evidence against ΛCDM.">
+<meta property="og:url" content="https://aarhuscosmology.github.io/h0-advent-calendar/">
+<meta property="og:image" content="https://aarhuscosmology.github.io/h0-advent-calendar/assets/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="An advent calendar of 24 numbered doors on a starry sky, the first one open.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The H0 Advent Calendar">
+<meta name="twitter:description" content="24 proposed solutions to the Hubble tension, one behind each door until Christmas Eve: their best fit and Bayesian evidence against ΛCDM.">
+<meta name="twitter:image" content="https://aarhuscosmology.github.io/h0-advent-calendar/assets/social-card.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><path d='M32 4l7 20h21l-17 12 7 21-18-13-18 13 7-21L4 24h21z' fill='%23e8b64c'/></svg>">
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+
+<header class="masthead">
+  <p class="kicker">Aarhus Cosmology · December 2026</p>
+  <h1>The H<sub>0</sub> Advent Calendar</h1>
+  <p class="lede">The cosmic microwave background says the universe expands at about 68&nbsp;km/s/Mpc. The supernovae calibrated by SH0ES say 73. Santa's elves have until Christmas Eve to find out whether any of the proposed solutions really helps, and they test one candidate a day.</p>
+</header>
+
+<main>
+  <section class="calendar" aria-label="The 24 doors">
+    <div id="grid" class="grid"></div>
+    <p class="hint" id="hint"></p>
+  </section>
+
+  <section class="board" aria-labelledby="board-title">
+    <h2 id="board-title">Santa's list</h2>
+    <p class="section-lede">Every opened door, ranked by its Bayes factor against ΛCDM. A positive ln&nbsp;B means the data prefer the model once its extra parameters are paid for; Δχ² is how much better its best fit is.</p>
+    <div id="board" class="board-table" role="table" aria-label="Ranking of the opened models"></div>
+  </section>
+
+  <section class="method" aria-labelledby="method-title">
+    <h2 id="method-title">How the elves work</h2>
+    <div class="method-grid">
+      <div>
+        <h3>The data</h3>
+        <p>The combination of the <a href="https://arxiv.org/abs/2607.13283">H<sub>0</sub> World Cup</a>: Planck PR4 (CamSpec cut to ℓ&nbsp;&lt;&nbsp;1000 in TT and ℓ&nbsp;&lt;&nbsp;600 in TE and EE, with the low-ℓ likelihoods), ACT DR6 and SPT-3G D1 at small scales, CMB lensing from ACT, Planck and SPT, DESI DR2 BAO and Pantheon+ supernovae. The supernovae are calibrated by the SH0ES prior M<sub>B</sub>&nbsp;=&nbsp;−19.253&nbsp;±&nbsp;0.027.</p>
+      </div>
+      <div>
+        <h3>The models</h3>
+        <p>The candidates of the <a href="https://arxiv.org/abs/2107.10291">H<sub>0</sub> Olympics</a> and the H<sub>0</sub> World Cup, all computed with <a href="https://github.com/AarhusCosmology/CLASSpp_public">CLASS++</a>. Every model shares ΛCDM's priors, with three degenerate neutrinos of total mass 0.06–0.3&nbsp;eV, and takes its own parameters' priors from the paper it was entered in. Each door lists them. Many of these models are phenomenological toys, and a Bayes factor always depends on the priors.</p>
+      </div>
+      <div>
+        <h3>The numbers</h3>
+        <p>For each model the likelihood is emulated with <a href="https://github.com/AarhusCosmology/client-f">CLiENT</a>, a neural network trained by active learning on about 65&nbsp;000 evaluations of the true likelihood. The evidence comes from bridge sampling of the network, corrected with true likelihood values at its posterior samples. The best fit is a minimisation of the true likelihood itself, so Δχ² carries no emulator error and is good to about 0.1.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Made in Aarhus by the elves of <a href="https://aarhuscosmology.github.io/">Aarhus Cosmology</a>, with <a href="https://github.com/AarhusCosmology/CLASSpp_public">CLASS++</a>, <a href="https://github.com/AarhusCosmology/client-f">CLiENT</a>, <a href="https://github.com/AndreasNygaard/best-inference">BEST</a> and Claude.</p>
+  <p class="small" id="made"></p>
+</footer>
+
+<dialog id="door" aria-labelledby="door-title">
+  <article class="door-card">
+    <button class="close" type="button" aria-label="Close">×</button>
+    <p class="door-kicker" id="door-kicker"></p>
+    <h2 id="door-title"></h2>
+    <p class="door-teaser" id="door-teaser"></p>
+    <div id="door-body"></div>
+  </article>
+</dialog>
+
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script defer src="assets/calendar.js"></script>
+<script data-goatcounter="https://h0-advent.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

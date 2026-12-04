@@ -1,0 +1,26 @@
+{
+ "lcdm": {
+  "teaser": "The reference",
+  "story": "Six numbers, cold dark matter and a cosmological constant: the model every door is measured against. With the CMB, BAO and supernovae it gives H0 near 68 km/s/Mpc, and the SH0ES calibration asks for 73."
+ },
+ "dneff": {
+  "teaser": "One more reindeer",
+  "story": "Extra relativistic particles that stream freely, like an extra neutrino. More radiation makes the early universe expand faster and shrinks the sound horizon, which pushes H0 up. The price is more damping of the small-scale CMB."
+ },
+ "sidr": {
+  "teaser": "Dark radiation that sticks together",
+  "story": "The same extra radiation, but self-interacting, so it behaves as a perfect fluid. Without free-streaming it leaves the phase of the acoustic peaks alone, and the CMB allows more of it than of the free-streaming kind."
+ },
+ "lambda_s": {
+  "teaser": "Lambda flips its sign",
+  "story": "The cosmological constant is negative before a redshift z near 2 and positive after it. The late expansion history changes, the distance to the CMB is kept, and H0 can be larger."
+ },
+ "cpl": {
+  "teaser": "Dark energy that evolves",
+  "story": "Dark energy with an equation of state w(a) = w0 + wa (1 - a), the parametrisation DESI made famous. It changes only the late universe: it can move H0, but the BAO and the supernovae watch that epoch closely."
+ },
+ "me": {
+  "teaser": "A heavier electron",
+  "story": "The electron was heavier at recombination than it is today. The atoms then recombine earlier, the sound horizon is smaller and H0 rises, while the diffusion damping scale stays the same. Nucleosynthesis and neutrino decoupling follow the heavier electron too."
+ }
+}
