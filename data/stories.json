@@ -1,0 +1,54 @@
+{
+ "lcdm": {
+  "teaser": "The reference",
+  "story": "Six numbers, cold dark matter and a cosmological constant: the model every door is measured against. With the CMB, BAO and supernovae it gives H0 near 68 km/s/Mpc, and the SH0ES calibration asks for 73."
+ },
+ "dneff": {
+  "teaser": "One more reindeer",
+  "story": "Extra relativistic particles that stream freely, like an extra neutrino. More radiation makes the early universe expand faster and shrinks the sound horizon, which pushes H0 up. The price is more damping of the small-scale CMB."
+ },
+ "sidr": {
+  "teaser": "Dark radiation that sticks together",
+  "story": "The same extra radiation, but self-interacting, so it behaves as a perfect fluid. Without free-streaming it leaves the phase of the acoustic peaks alone, and the CMB allows more of it than of the free-streaming kind."
+ },
+ "lambda_s": {
+  "teaser": "Lambda flips its sign",
+  "story": "The cosmological constant is negative before a redshift z near 2 and positive after it. The late expansion history changes, the distance to the CMB is kept, and H0 can be larger."
+ },
+ "cpl": {
+  "teaser": "Dark energy that evolves",
+  "story": "Dark energy with an equation of state w(a) = w0 + wa (1 - a), the parametrisation DESI made famous. It changes only the late universe: it can move H0, but the BAO and the supernovae watch that epoch closely."
+ },
+ "me": {
+  "teaser": "A heavier electron",
+  "story": "The electron was heavier at recombination than it is today. The atoms then recombine earlier, the sound horizon is smaller and H0 rises, while the diffusion damping scale stays the same. Nucleosynthesis and neutrino decoupling follow the heavier electron too."
+ },
+ "mixed_dr": {
+  "teaser": "Two kinds of dark radiation",
+  "story": "Some extra radiation streams freely, as in door 1, and some interacts with itself, as in door 2. The data decide the split."
+ },
+ "pede": {
+  "teaser": "Dark energy that emerges",
+  "story": "A dark energy that was absent in the past and grows towards today, with a density that follows a tanh in log(1 + z). It has no free parameter at all, so the Bayes factor is the likelihood ratio itself."
+ },
+ "modrec": {
+  "teaser": "Recombination, rearranged",
+  "story": "The free-electron fraction of standard recombination, shifted in redshift and given a Gaussian bump: four parameters that mimic what primordial magnetic fields could do to recombination."
+ },
+ "nadm": {
+  "teaser": "Dark matter in a dark breeze",
+  "story": "Self-interacting dark radiation that also scatters on the dark matter, at a rate that falls as the universe expands. The dark matter feels a drag, which lowers the growth of structure on small scales."
+ },
+ "gpede": {
+  "teaser": "Emerging, but how fast?",
+  "story": "The emergent dark energy of door 7 with a parameter Δ for how quickly it appears: Δ = 0 is ΛCDM and Δ = 1 is door 7."
+ },
+ "idm_de": {
+  "teaser": "Dark matter feeds dark energy",
+  "story": "Dark matter and dark energy exchange energy at a rate ξHρ_de. The dark matter the early universe sees can then differ from today's, and the late expansion changes with it."
+ },
+ "clumping": {
+  "teaser": "Lumpy baryons",
+  "story": "Primordial magnetic fields could make the baryons clumpy on small scales. In denser regions recombination happens earlier, so recombination as a whole ends earlier and the sound horizon is smaller. The clumping is modelled with three zones of different density."
+ }
+}
