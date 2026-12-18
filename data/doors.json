@@ -1,0 +1,2189 @@
+{
+ "made": "2026-12-04T20:48+00:00",
+ "classpp": "165c444e",
+ "client": "4b3626e",
+ "data": "H0WC+SH0ES: Planck PR4 CamSpec (cut) + Commander + SRoll2, ACT DR6 lite, SPT-3G D1 lite, ACT DR6 + Planck PR4 and SPT MUSE lensing, DESI DR2 BAO, Pantheon+ with the SH0ES M_B prior",
+ "reference": {
+  "door": 0,
+  "slug": "lcdm",
+  "title": "ΛCDM",
+  "group": "-",
+  "source": "the reference of every door",
+  "classpp": "165c444e",
+  "client": "4b3626e",
+  "run": "xmas_00_lcdm",
+  "results_dir": "20261130_074528_xmas_00_lcdm",
+  "parameters": [],
+  "replaces": [],
+  "dropped": [],
+  "n_extra": 0,
+  "notes": [],
+  "blocked": null,
+  "status": "done",
+  "evidence": {
+   "network": 15,
+   "bridge": -2946.5223758463003,
+   "bridge_spread": 0.018063866279687858,
+   "modes": 1,
+   "boost_error_rms": 0.030536557605464833,
+   "history": {
+    "6": -2946.87,
+    "7": -2946.611,
+    "8": -2946.548,
+    "9": -2946.532,
+    "10": -2946.521,
+    "11": -2946.516,
+    "12": -2946.511,
+    "13": -2946.507,
+    "14": -2946.503,
+    "15": -2946.522
+   },
+   "settling": 0.008429180086957063,
+   "H0": [
+    68.51811218261719,
+    0.24655793607234955
+   ],
+   "correction": {
+    "value": 0.0003566144620812395,
+    "error": 0.001152687761145557
+   },
+   "lnZ": -2946.5220192318384,
+   "lnZ_err": 0.019967048629767302
+  },
+  "best_fit": {
+   "chi2": 5800.3228370571,
+   "start": "network",
+   "log": "minimise_xmas_00_lcdm_7357341.json",
+   "evaluations": 675,
+   "params": {
+    "omega_b": 0.022503390909969938,
+    "omega_cdm": 0.11711993313176974,
+    "H0": 68.53410711138436,
+    "logA": 3.0706923513954947,
+    "n_s": 0.9755150407594794,
+    "tau_reio": 0.0696244607675182,
+    "m_int": 0.06,
+    "A_planck": 1.0020240926017991,
+    "amp_143": 5.810050558375148,
+    "amp_217": 8.185252542283132,
+    "amp_143x217": 3.702508603485624e-05,
+    "n_143": 4.469534949724776e-05,
+    "n_217": 2.417916675288633,
+    "n_143x217": 2.2583502698019813,
+    "calTE": 0.9956200755179059,
+    "calEE": 0.9974114458699502,
+    "P_act": 1.0024907046555074,
+    "Tcal": 0.9991898958673703,
+    "Ecal": 1.0075543140375463,
+    "Mb": -19.40505315681307
+   },
+   "per_likelihood": {
+    "planck_2018_lowl.TT": 21.859,
+    "planck_2018_lowl.EE_sroll2": 393.903,
+    "planck_NPIPE_highl_CamSpec.TTTEEE": 3569.183,
+    "act_lite_trimmed.ACTDR6CMBonlyTrimmed": 159.633,
+    "candl.interface.CandlCobayaLikelihood": 163.084,
+    "act_dr6_lenslike.ACTDR6LensLike": 19.527,
+    "muse3glike.cobaya.spt3g_2yr_delensed_ee_optimal_pp_muse": 22.731,
+    "bao.desi_dr2.desi_bao_all": 10.773,
+    "sn.pantheonplus": 1406.951
+   },
+   "SH0ES": 31.714900544335368
+  },
+  "vs_lcdm": {}
+ },
+ "doors": [
+  {
+   "door": 1,
+   "slug": "dneff",
+   "title": "Free-streaming dark radiation (ΔNeff)",
+   "group": "R",
+   "source": "World Cup 2.7 (arXiv:2607.13283)",
+   "classpp": "165c444e",
+   "client": "4b3626e",
+   "run": "xmas_01_dneff",
+   "results_dir": "20261130_074528_xmas_01_dneff",
+   "parameters": [
+    {
+     "name": "dN_ur",
+     "latex": "\\Delta N_{\\rm eff}",
+     "min": 0.0,
+     "max": 1.0
+    }
+   ],
+   "replaces": [],
+   "dropped": [],
+   "n_extra": 1,
+   "notes": [],
+   "blocked": null,
+   "status": "done",
+   "evidence": {
+    "network": 15,
+    "bridge": -2944.147248100977,
+    "bridge_spread": 0.006967769718112896,
+    "modes": 1,
+    "boost_error_rms": 0.030735494464670002,
+    "history": {
+     "6": -2944.796,
+     "7": -2944.259,
+     "8": -2944.183,
+     "9": -2944.168,
+     "10": -2944.166,
+     "11": -2944.175,
+     "12": -2944.171,
+     "13": -2944.143,
+     "14": -2944.162,
+     "15": -2944.147
+    },
+    "settling": 0.008119796428447675,
+    "H0": [
+     69.84242248535156,
+     0.5424976348876953
+    ],
+    "correction": {
+     "value": 0.0016088780413534565,
+     "error": 0.0014720858876224728
+    },
+    "lnZ": -2944.1456392229356,
+    "lnZ_err": 0.010800367852282621
+   },
+   "best_fit": {
+    "chi2": 5792.8213847944535,
+    "start": "train1",
+    "log": "minimise_xmas_01_dneff_7357344.json",
+    "evaluations": 1632,
+    "params": {
+     "omega_b": 0.0226837947991687,
+     "omega_cdm": 0.12124504552061206,
+     "H0": 69.89427835134764,
+     "logA": 3.0762420952264065,
+     "n_s": 0.9843694552598287,
+     "tau_reio": 0.06736143865341448,
+     "m_int": 0.06,
+     "dN_ur": 0.2402471556035169,
+     "A_planck": 1.0019354700793628,
+     "amp_143": 5.813717470445421,
+     "amp_217": 7.437410244587421,
+     "amp_143x217": 3.702508603485624e-05,
+     "n_143": 4.4695349497247764e-05,
+     "n_217": 2.2634528244089815,
+     "n_143x217": 2.4034981457380002,
+     "calTE": 0.9960873890625408,
+     "calEE": 0.9973374340832505,
+     "P_act": 1.003827937358867,
+     "Tcal": 0.9989331236885082,
+     "Ecal": 1.0096135993054163,
+     "Mb": -19.36406604515204
+    },
+    "per_likelihood": {
+     "planck_2018_lowl.TT": 21.013,
+     "planck_2018_lowl.EE_sroll2": 392.689,
+     "planck_NPIPE_highl_CamSpec.TTTEEE": 3574.805,
+     "act_lite_trimmed.ACTDR6CMBonlyTrimmed": 164.938,
+     "candl.interface.CandlCobayaLikelihood": 162.229,
+     "act_dr6_lenslike.ACTDR6LensLike": 20.043,
+     "muse3glike.cobaya.spt3g_2yr_delensed_ee_optimal_pp_muse": 21.514,
+     "bao.desi_dr2.desi_bao_all": 10.495,
+     "sn.pantheonplus": 1407.262
+    },
+    "SH0ES": 16.921353066824263
+   },
+   "vs_lcdm": {
+    "dchi2": -7.5,
+    "dAIC": -5.5,
+    "lnB": 2.38,
+    "lnB_err": 0.02
+   }
+  },
+  {
+   "door": 2,
+   "slug": "sidr",
+   "title": "Self-interacting dark radiation",
+   "group": "R",
+   "source": "World Cup 2.8",
+   "classpp": "165c444e",
+   "client": "4b3626e",
+   "run": "xmas_02_sidr",
+   "results_dir": "20261130_074539_xmas_02_sidr",
+   "parameters": [
+    {
+     "name": "N_idr",
+     "latex": "N_{\\rm idr}",
+     "min": 0.0,
+     "max": 1.0
+    }
+   ],
+   "replaces": [],
+   "dropped": [],
+   "n_extra": 1,
+   "notes": [],
+   "blocked": null,
+   "status": "done",
+   "evidence": {
+    "network": 14,
+    "bridge": -2945.4828049938765,
+    "bridge_spread": 0.0038096450852675417,
+    "modes": 1,
+    "boost_error_rms": 0.06923205521049787,
+    "history": {
+     "5": -2946.329,
+     "6": -2945.552,
+     "7": -2945.473,
+     "8": -2945.494,
+     "9": -2945.503,
+     "10": -2945.498,
+     "11": -2945.49,
+     "12": -2945.492,
+     "13": -2945.478,
+     "14": -2945.483
+    },
+    "settling": 0.005659830905205113,
+    "H0": [
+     69.54217529296875,
+     0.508145272731781
+    ],
+    "correction": {
+     "value": 0.0030819706319356044,
+     "error": 0.0035627644968664655
+    },
+    "lnZ": -2945.4797230232443,
+    "lnZ_err": 0.00769677675467791
+   },
+   "best_fit": {
+    "chi2": 5794.637453801514,
+    "start": "train1",
+    "log": "minimise_xmas_02_sidr_7357347.json",
+    "evaluations": 1173,
+    "params": {
+     "omega_b": 0.022668558394606728,
+     "omega_cdm": 0.12001961370720571,
+     "H0": 69.56711147586381,
+     "logA": 3.07071753819674,
+     "n_s": 0.9781343544474017,
+     "tau_reio": 0.07091223593246128,
+     "m_int": 0.06,
+     "N_idr": 0.15815269069521534,
+     "A_planck": 1.0020866294959616,
+     "amp_143": 5.808435126835969,
+     "amp_217": 8.640528827425397,
+     "amp_143x217": 3.702508603485624e-05,
+     "n_143": 4.4695349497247744e-05,
+     "n_217": 2.5361884116467657,
+     "n_143x217": 2.5077026831934166,
+     "calTE": 0.9956128007113014,
+     "calEE": 0.9956822202607893,
+     "P_act": 1.003148589633267,
+     "Tcal": 0.9990449264734982,
+     "Ecal": 1.0088412191660472,
+     "Mb": -19.373986829766224
+    },
+    "per_likelihood": {
+     "planck_2018_lowl.TT": 21.446,
+     "planck_2018_lowl.EE_sroll2": 394.521,
+     "planck_NPIPE_highl_CamSpec.TTTEEE": 3571.534,
+     "act_lite_trimmed.ACTDR6CMBonlyTrimmed": 164.238,
+     "candl.interface.CandlCobayaLikelihood": 162.268,
+     "act_dr6_lenslike.ACTDR6LensLike": 19.764,
+     "muse3glike.cobaya.spt3g_2yr_delensed_ee_optimal_pp_muse": 22.011,
+     "bao.desi_dr2.desi_bao_all": 10.358,
+     "sn.pantheonplus": 1407.271
+    },
+    "SH0ES": 20.079304495036027
+   },
+   "vs_lcdm": {
+    "dchi2": -5.69,
+    "dAIC": -3.69,
+    "lnB": 1.04,
+    "lnB_err": 0.02
+   }
+  },
+  {
+   "door": 3,
+   "slug": "lambda_s",
+   "title": "Sign-switching cosmological constant (ΛsCDM)",
+   "group": "L",
+   "source": "World Cup 2.11",
+   "classpp": "165c444e",
+   "client": "4b3626e",
+   "run": "xmas_03_lambda_s",
+   "results_dir": "20261130_074528_xmas_03_lambda_s",
+   "parameters": [
+    {
+     "name": "z_switch_lambda",
+     "latex": "z_\\dagger",
+     "min": 1.0,
+     "max": 10.0
+    }
+   ],
+   "replaces": [],
+   "dropped": [],
+   "n_extra": 1,
+   "notes": [
+    "CLASS++'s tanh step of sharpness 20 per unit ln a (the default), not the sign function: at fixed theta_s 0.03 km/s/Mpc from the sharp limit at z_t = 1.7, 1.1 at z_t = 1.2"
+   ],
+   "blocked": null,
+   "status": "done",
+   "evidence": {
+    "network": 15,
+    "bridge": -2942.61463148384,
+    "bridge_spread": 0.005104944537683208,
+    "modes": 1,
+    "boost_error_rms": 0.06376753321510764,
+    "history": {
+     "6": -2943.499,
+     "7": -2942.796,
+     "8": -2942.67,
+     "9": -2942.653,
+     "10": -2942.642,
+     "11": -2942.634,
+     "12": -2942.631,
+     "13": -2942.616,
+     "14": -2942.634,
+     "15": -2942.615
+    },
+    "settling": 0.008899949594884226,
+    "H0": [
+     69.03409576416016,
+     0.30688273906707764
+    ],
+    "correction": {
+     "value": 0.002751230740718924,
+     "error": 0.0035993967904203684
+    },
+    "lnZ": -2942.6118802530996,
+    "lnZ_err": 0.010873142084015549
+   },
+   "best_fit": {
+    "chi2": 5789.175473037945,
+    "start": "network",
+    "log": "minimise_xmas_03_lambda_s_7357350.json",
+    "evaluations": 782,
+    "params": {
+     "omega_b": 0.02243462924815793,
+     "omega_cdm": 0.11902120397302957,
+     "H0": 69.23574408652156,
+     "logA": 3.052536975541326,
+     "n_s": 0.9718316104853345,
+     "tau_reio": 0.059691072222751884,
+     "m_int": 0.06035385858700589,
+     "z_switch_lambda": 2.6321731895276104,
+     "A_planck": 1.0008005401568258,
+     "amp_143": 5.810248146570456,
+     "amp_217": 8.156539201200738,
+     "amp_143x217": 3.702508603485624e-05,
+     "n_143": 4.469534949724776e-05,
+     "n_217": 2.4266474764420267,
+     "n_143x217": 2.248804867116352,
+     "calTE": 0.9949047503875742,
+     "calEE": 0.9950057362267323,
+     "P_act": 1.0020599853017116,
+     "Tcal": 0.9983329446832949,
+     "Ecal": 1.0068238392947677,
+     "Mb": -19.38406695447353
+    },
+    "per_likelihood": {
+     "planck_2018_lowl.TT": 24.967,
+     "planck_2018_lowl.EE_sroll2": 390.384,
+     "planck_NPIPE_highl_CamSpec.TTTEEE": 3570.182,
+     "act_lite_trimmed.ACTDR6CMBonlyTrimmed": 157.792,
+     "candl.interface.CandlCobayaLikelihood": 161.264,
+     "act_dr6_lenslike.ACTDR6LensLike": 20.014,
+     "muse3glike.cobaya.spt3g_2yr_delensed_ee_optimal_pp_muse": 21.016,
+     "bao.desi_dr2.desi_bao_all": 11.891,
+     "sn.pantheonplus": 1407.276
+    },
+    "SH0ES": 23.56453574069403
+   },
+   "vs_lcdm": {
+    "dchi2": -11.15,
+    "dAIC": -9.15,
+    "lnB": 3.91,
+    "lnB_err": 0.02
+   }
+  },
+  {
+   "door": 4,
+   "slug": "cpl",
+   "title": "Evolving dark energy (w0wa, CPL)",
+   "group": "L",
+   "source": "H0 Olympics 2.5.1 (arXiv:2107.10291)",
+   "classpp": "165c444e",
+   "client": "4b3626e",
+   "run": "xmas_04_cpl",
+   "results_dir": "20261130_180708_xmas_04_cpl",
+   "parameters": [
+    {
+     "name": "w0_fld",
+     "latex": "w_0",
+     "min": -2.0,
+     "max": -0.3333333333333333
+    },
+    {
+     "name": "wa_fld",
+     "latex": "w_a",
+     "min": -3.0,
+     "max": 2.0
+    }
+   ],
+   "replaces": [],
+   "dropped": [],
+   "n_extra": 2,
+   "notes": [],
+   "blocked": null,
+   "status": "done",
+   "evidence": {
+    "network": 16,
+    "bridge": -2943.6273022145756,
+    "bridge_spread": 0.004722274437966674,
+    "modes": 1,
+    "boost_error_rms": 0.04438433078698848,
+    "history": {
+     "7": -2944.077,
+     "8": -2943.774,
+     "9": -2943.645,
+     "10": -2943.623,
+     "11": -2943.637,
+     "12": -2943.628,
+     "13": -2943.627,
+     "14": -2943.621,
+     "15": -2943.624,
+     "16": -2943.627
+    },
+    "settling": 0.0025156195228876327,
+    "H0": [
+     68.92064666748047,
+     0.5508554577827454
+    ],
+    "correction": {
+     "value": 0.0006517623036979003,
+     "error": 0.0024742228286012964
+    },
+    "lnZ": -2943.626650452272,
+    "lnZ_err": 0.005894912726833084
+   },
+   "best_fit": {
+    "chi2": 5785.0055302264545,
+    "start": "train1",
+    "log": "minimise_xmas_04_cpl_7357353.json",
+    "evaluations": 1729,
+    "params": {
+     "omega_b": 0.02243502953339198,
+     "omega_cdm": 0.11886690263853561,
+     "H0": 68.98473574536168,
+     "logA": 3.052382343214295,
+     "n_s": 0.9718585723436051,
+     "tau_reio": 0.059727704603837486,
+     "m_int": 0.06,
+     "w0_fld": -0.8782654344274825,
+     "wa_fld": -0.6250935804460444,
+     "A_planck": 1.000791146547398,
+     "amp_143": 5.807236888373773,
+     "amp_217": 7.753713577567711,
+     "amp_143x217": 3.702508603485624e-05,
+     "n_143": 4.4695349497247744e-05,
+     "n_217": 2.331170162764085,
+     "n_143x217": 2.2324329374109335,
+     "calTE": 0.9950371027022182,
+     "calEE": 0.9955060518536497,
+     "P_act": 1.002130347068298,
+     "Tcal": 0.998313360226454,
+     "Ecal": 1.006935569666379,
+     "Mb": -19.38038479239379
+    },
+    "per_likelihood": {
+     "planck_2018_lowl.TT": 22.076,
+     "planck_2018_lowl.EE_sroll2": 390.362,
+     "planck_NPIPE_highl_CamSpec.TTTEEE": 3570.057,
+     "act_lite_trimmed.ACTDR6CMBonlyTrimmed": 157.935,
+     "candl.interface.CandlCobayaLikelihood": 161.149,
+     "act_dr6_lenslike.ACTDR6LensLike": 19.77,
+     "muse3glike.cobaya.spt3g_2yr_delensed_ee_optimal_pp_muse": 20.796,
+     "bao.desi_dr2.desi_bao_all": 14.662,
+     "sn.pantheonplus": 1405.171
+    },
+    "SH0ES": 22.259101965993374
+   },
+   "vs_lcdm": {
+    "dchi2": -15.32,
+    "dAIC": -11.32,
+    "lnB": 2.9,
+    "lnB_err": 0.02
+   }
+  },
+  {
+   "door": 5,
+   "slug": "me",
+   "title": "Varying electron mass",
+   "group": "M",
+   "source": "World Cup 2.5",
+   "classpp": "165c444e",
+   "client": "4b3626e",
+   "run": "xmas_05_me",
+   "results_dir": "20261130_182024_xmas_05_me",
+   "parameters": [
+    {
+     "name": "varying_me",
+     "latex": "m_{e,\\rm early}/m_{e,\\rm late}",
+     "min": 0.8,
+     "max": 1.2
+    }
+   ],
+   "replaces": [],
+   "dropped": [],
+   "n_extra": 1,
+   "notes": [
+    "BBN and neutrino decoupling follow m_e (CLASS++ #519); the network's N_eff shift is carried by N_ur, so m_e below about 0.93 (N_ur < 0) is refused: far below the posterior"
+   ],
+   "blocked": null,
+   "status": "done",
+   "evidence": {
+    "network": 17,
+    "bridge": -2937.4107837730703,
+    "bridge_spread": 0.004566689090263365,
+    "modes": 1,
+    "boost_error_rms": 0.03140052540653723,
+    "history": {
+     "8": -2937.763,
+     "9": -2937.481,
+     "10": -2937.425,
+     "11": -2937.417,
+     "12": -2937.408,
+     "13": -2937.419,
+     "14": -2937.432,
+     "15": -2937.426,
+     "16": -2937.421,
+     "17": -2937.411
+    },
+    "settling": 0.006470310922030816,
+    "H0": [
+     71.02665710449219,
+     0.5589256882667542
+    ],
+    "correction": {
+     "value": -0.0041602625462955345,
+     "error": 0.0011531575486344082
+    },
+    "lnZ": -2937.414944035617,
+    "lnZ_err": 0.00800308346869219
+   },
+   "best_fit": {
+    "chi2": 5778.840774919879,
+    "start": "train2",
+    "log": "minimise_xmas_05_me_7357356.json",
+    "evaluations": 1717,
+    "params": {
+     "omega_b": 0.022812215722972852,
+     "omega_cdm": 0.1225042969529295,
+     "H0": 70.841111727669,
+     "logA": 3.0587954190932005,
+     "n_s": 0.9704852338172056,
+     "tau_reio": 0.06039021614146182,
+     "m_int": 0.09790718461894024,
+     "varying_me": 1.0179030971269654,
+     "A_planck": 1.0008842003910552,
+     "amp_143": 5.807663303987683,
+     "amp_217": 7.584208473803621,
+     "amp_143x217": 3.702508603485624e-05,
+     "n_143": 4.4695349497247744e-05,
+     "n_217": 2.3003962732368004,
+     "n_143x217": 2.3463216226336283,
+     "calTE": 0.9952326227113603,
+     "calEE": 0.9950307982438382,
+     "P_act": 1.0025345678577884,
+     "Tcal": 0.9983249854931427,
+     "Ecal": 1.0076465694255534,
+     "Mb": -19.33679706361552
+    },
+    "per_likelihood": {
+     "planck_2018_lowl.TT": 22.867,
+     "planck_2018_lowl.EE_sroll2": 390.451,
+     "planck_NPIPE_highl_CamSpec.TTTEEE": 3573.669,
+     "act_lite_trimmed.ACTDR6CMBonlyTrimmed": 160.219,
+     "candl.interface.CandlCobayaLikelihood": 160.294,
+     "act_dr6_lenslike.ACTDR6LensLike": 20.196,
+     "muse3glike.cobaya.spt3g_2yr_delensed_ee_optimal_pp_muse": 20.861,
+     "bao.desi_dr2.desi_bao_all": 11.656,
+     "sn.pantheonplus": 1408.179
+    },
+    "SH0ES": 9.632301605738814
+   },
+   "vs_lcdm": {
+    "dchi2": -21.48,
+    "dAIC": -19.48,
+    "lnB": 9.11,
+    "lnB_err": 0.02
+   }
+  },
+  {
+   "door": 6,
+   "slug": "mixed_dr",
+   "title": "Mixed free-streaming and self-interacting dark radiation",
+   "group": "R",
+   "source": "H0 Olympics 2.3.3",
+   "classpp": "165c444e",
+   "client": "4b3626e",
+   "run": "xmas_06_mixed_dr",
+   "results_dir": "20261130_200555_xmas_06_mixed_dr",
+   "parameters": [
+    {
+     "name": "dN_tot",
+     "latex": "\\Delta N_{\\rm tot}",
+     "min": 0.0,
+     "max": 1.0
+    },
+    {
+     "name": "f_idr",
+     "latex": "f_{\\rm idr}",
+     "min": 0.0,
+     "max": 1.0
+    }
+   ],
+   "replaces": [],
+   "dropped": [],
+   "n_extra": 2,
+   "notes": [
+    "here the three neutrinos always stream freely, and only the extra radiation is split. The H0 Olympics also let a fraction of the neutrinos join the fluid, but a neutrino species joins whole or not at all, and the data rule out even one",
+    "the Olympics give no upper edge: Delta N_tot in [0, 1], as for the World Cup's other dark radiation"
+   ],
+   "blocked": null,
+   "status": "done",
+   "evidence": {
+    "network": 15,
+    "bridge": -2944.7121305780906,
+    "bridge_spread": 0.008808939739651387,
+    "modes": 1,
+    "boost_error_rms": 0.07298389449710149,
+    "history": {
+     "6": -2945.778,
+     "7": -2944.751,
+     "8": -2944.729,
+     "9": -2944.735,
+     "10": -2944.737,
+     "11": -2944.73,
+     "12": -2944.725,
+     "13": -2944.727,
+     "14": -2944.708,
+     "15": -2944.712
+    },
+    "settling": 0.007998430660354378,
+    "H0": [
+     69.76776885986328,
+     0.550717830657959
+    ],
+    "correction": {
+     "value": -0.008674962374610296,
+     "error": 0.0029346804144652367
+    },
+    "lnZ": -2944.7208055404653,
+    "lnZ_err": 0.012254985169324044
+   },
+   "best_fit": {
+    "chi2": 5792.8595350748765,
+    "start": "network",
+    "log": "minimise_xmas_06_mixed_dr_7357359.json",
+    "evaluations": 646,
+    "params": {
+     "omega_b": 0.0226733912716069,
+     "omega_cdm": 0.12096570293924727,
+     "H0": 69.83495398901218,
+     "logA": 3.0766660948399767,
+     "n_s": 0.9836992961318265,
+     "tau_reio": 0.06845110115543558,
+     "m_int": 0.06,
+     "dN_tot": 0.22577863182936278,
+     "f_idr": 0.05489206065974402,
+     "A_planck": 1.0017989202140918,
+     "amp_143": 5.810308416695845,
+     "amp_217": 7.635200363551873,
+     "amp_143x217": 3.702508603485624e-05,
+     "n_143": 4.4695349497247764e-05,
+     "n_217": 2.310336768632569,
+     "n_143x217": 2.4116729042258194,
+     "calTE": 0.9960308049633283,
+     "calEE": 0.997311614191008,
+     "P_act": 1.003739568819404,
+     "Tcal": 0.9988358292132162,
+     "Ecal": 1.0094681163104637,
+     "Mb": -19.36590400297971
+    },
+    "per_likelihood": {
+     "planck_2018_lowl.TT": 21.067,
+     "planck_2018_lowl.EE_sroll2": 393.222,
+     "planck_NPIPE_highl_CamSpec.TTTEEE": 3574.105,
+     "act_lite_trimmed.ACTDR6CMBonlyTrimmed": 164.661,
+     "candl.interface.CandlCobayaLikelihood": 162.189,
+     "act_dr6_lenslike.ACTDR6LensLike": 19.986,
+     "muse3glike.cobaya.spt3g_2yr_delensed_ee_optimal_pp_muse": 21.539,
+     "bao.desi_dr2.desi_bao_all": 10.458,
+     "sn.pantheonplus": 1407.294
+    },
+    "SH0ES": 17.486027282362958
+   },
+   "vs_lcdm": {
+    "dchi2": -7.46,
+    "dAIC": -3.46,
+    "lnB": 1.8,
+    "lnB_err": 0.02
+   }
+  },
+  {
+   "door": 7,
+   "slug": "pede",
+   "title": "Phenomenologically emergent dark energy (PEDE)",
+   "group": "L",
+   "source": "H0 Olympics 2.5.2",
+   "classpp": "165c444e",
+   "client": "4b3626e",
+   "run": "xmas_07_pede",
+   "results_dir": "20261130_184126_xmas_07_pede",
+   "parameters": [],
+   "replaces": [],
+   "dropped": [],
+   "n_extra": 0,
+   "notes": [
+    "no parameter beyond LambdaCDM's: ln B is the likelihood ratio averaged over the base priors"
+   ],
+   "blocked": null,
+   "status": "done",
+   "evidence": {
+    "network": 14,
+    "bridge": -2958.334389337276,
+    "bridge_spread": 0.014323524945834302,
+    "modes": 1,
+    "boost_error_rms": 0.03012287749244156,
+    "history": {
+     "5": -2958.699,
+     "6": -2958.439,
+     "7": -2958.341,
+     "8": -2958.361,
+     "9": -2958.332,
+     "10": -2958.334,
+     "11": -2958.323,
+     "12": -2958.33,
+     "13": -2958.325,
+     "14": -2958.334
+    },
+    "settling": 0.0040184691321625155,
+    "H0": [
+     71.85617065429688,
+     0.3472420871257782
+    ],
+    "correction": {
+     "value": 0.0018119330553272306,
+     "error": 0.0020830622316659496
+    },
+    "lnZ": -2958.332577404221,
+    "lnZ_err": 0.01502167132182946
+   },
+   "best_fit": {
+    "chi2": 5827.518667594572,
+    "start": "train2",
+    "log": "minimise_xmas_07_pede_7357362.json",
+    "evaluations": 1065,
+    "params": {
+     "omega_b": 0.022384158622580735,
+     "omega_cdm": 0.11978793460461425,
+     "H0": 71.87579246943956,
+     "logA": 3.0522695130339774,
+     "n_s": 0.9698597084691214,
+     "tau_reio": 0.05884197622105955,
+     "m_int": 0.1090320215136837,
+     "A_planck": 1.000583511980081,
+     "amp_143": 5.804000531874148,
+     "amp_217": 7.5132763149427895,
+     "amp_143x217": 3.702508603485624e-05,
+     "n_143": 4.469534949724776e-05,
+     "n_217": 2.2772491937514148,
+     "n_143x217": 2.290408604208014,
+     "calTE": 0.9947547606220669,
+     "calEE": 0.9947898062424272,
+     "P_act": 1.0020407407038974,
+     "Tcal": 0.99818289595804,
+     "Ecal": 1.0068703336952107,
+     "Mb": -19.335516258068136
+    },
+    "per_likelihood": {
+     "planck_2018_lowl.TT": 22.216,
+     "planck_2018_lowl.EE_sroll2": 390.261,
+     "planck_NPIPE_highl_CamSpec.TTTEEE": 3571.567,
+     "act_lite_trimmed.ACTDR6CMBonlyTrimmed": 158.398,
+     "candl.interface.CandlCobayaLikelihood": 160.543,
+     "act_dr6_lenslike.ACTDR6LensLike": 19.688,
+     "muse3glike.cobaya.spt3g_2yr_delensed_ee_optimal_pp_muse": 20.598,
+     "bao.desi_dr2.desi_bao_all": 25.746,
+     "sn.pantheonplus": 1448.306
+    },
+    "SH0ES": 9.340099925332215
+   },
+   "vs_lcdm": {
+    "dchi2": 27.2,
+    "dAIC": 27.2,
+    "lnB": -11.81,
+    "lnB_err": 0.02
+   }
+  },
+  {
+   "door": 8,
+   "slug": "modrec",
+   "title": "Four-parameter modified recombination",
+   "group": "M",
+   "source": "World Cup 2.6",
+   "classpp": "165c444e",
+   "client": "4b3626e",
+   "run": "xmas_08_modrec",
+   "results_dir": "20261201_054937_xmas_08_modrec",
+   "parameters": [
+    {
+     "name": "modrec_Delta_z",
+     "latex": "\\Delta z",
+     "min": -100.0,
+     "max": 100.0
+    },
+    {
+     "name": "modrec_A_gauss",
+     "latex": "A_{\\rm gauss}",
+     "min": 0.01,
+     "max": 0.5
+    },
+    {
+     "name": "modrec_z_gauss",
+     "latex": "z_{\\rm gauss}",
+     "min": 500.0,
+     "max": 1500.0
+    },
+    {
+     "name": "modrec_sigma_gauss",
+     "latex": "\\sigma_{\\rm gauss}",
+     "min": 10.0,
+     "max": 500.0
+    }
+   ],
+   "replaces": [],
+   "dropped": [],
+   "n_extra": 4,
+   "notes": [],
+   "blocked": null,
+   "status": "done",
+   "evidence": {
+    "network": 18,
+    "bridge": -2940.361976124916,
+    "bridge_spread": 0.021577637331275667,
+    "modes": 2,
+    "boost_error_rms": 0.3111916122712115,
+    "history": {
+     "9": -2942.852,
+     "10": -2940.764,
+     "11": -2940.54,
+     "12": -2940.471,
+     "13": -2940.413,
+     "14": -2940.377,
+     "15": -2940.32,
+     "16": -2940.34,
+     "17": -2940.337,
+     "18": -2940.362
+    },
+    "settling": 0.011111407944664971,
+    "correction_unavailable": "unreliable region-cell mixture weights (cells [0, 1])",
+    "H0": [
+     70.6182632446289,
+     0.5845364928245544
+    ],
+    "correction": null,
+    "lnZ": -2940.361976124916,
+    "lnZ_err": 0.024270513371431292
+   },
+   "best_fit": {
+    "chi2": 5774.354308112586,
+    "start": "network",
+    "log": "minimise_xmas_08_modrec_7357365.json",
+    "evaluations": 1610,
+    "params": {
+     "omega_b": 0.0226202973182956,
+     "omega_cdm": 0.1226264766943388,
+     "H0": 70.66111012338393,
+     "logA": 3.046778611964861,
+     "n_s": 0.9593315163940416,
+     "tau_reio": 0.057187368789330714,
+     "m_int": 0.08458784750246337,
+     "modrec_Delta_z": 30.083239212635128,
+     "modrec_A_gauss": 0.1743153845282431,
+     "modrec_z_gauss": 907.6079175561063,
+     "modrec_sigma_gauss": 159.45135668972384,
+     "A_planck": 1.000750430256028,
+     "amp_143": 6.067110861261019,
+     "amp_217": 7.2793163547211215,
+     "amp_143x217": 0.06922521907542223,
+     "n_143": 0.05832179757883971,
+     "n_217": 2.195309776934005,
+     "n_143x217": 1.813686071111917,
+     "calTE": 0.9951883359475722,
+     "calEE": 0.9971843700288232,
+     "P_act": 1.002465883589611,
+     "Tcal": 0.9982589748511421,
+     "Ecal": 1.006458026929527,
+     "Mb": -19.341870936118028
+    },
+    "per_likelihood": {
+     "planck_2018_lowl.TT": 24.861,
+     "planck_2018_lowl.EE_sroll2": 390.001,
+     "planck_NPIPE_highl_CamSpec.TTTEEE": 3568.76,
+     "act_lite_trimmed.ACTDR6CMBonlyTrimmed": 155.748,
+     "candl.interface.CandlCobayaLikelihood": 163.349,
+     "act_dr6_lenslike.ACTDR6LensLike": 19.86,
+     "muse3glike.cobaya.spt3g_2yr_delensed_ee_optimal_pp_muse": 21.032,
+     "bao.desi_dr2.desi_bao_all": 11.346,
+     "sn.pantheonplus": 1407.928
+    },
+    "SH0ES": 10.834078582297028
+   },
+   "vs_lcdm": {
+    "dchi2": -25.97,
+    "dAIC": -17.97,
+    "lnB": 6.16,
+    "lnB_err": 0.03
+   }
+  },
+  {
+   "door": 9,
+   "slug": "nadm",
+   "title": "Dark radiation interacting with dark matter (Γ ∝ a⁻²)",
+   "group": "R",
+   "source": "H0 Olympics 2.3.4",
+   "classpp": "48ac52d5",
+   "client": "d11e53e",
+   "run": "xmas_09_nadm",
+   "results_dir": "20261203_130844_xmas_09_nadm",
+   "parameters": [
+    {
+     "name": "N_idr",
+     "latex": "N_{\\rm idr}",
+     "min": 0.0,
+     "max": 1.0
+    },
+    {
+     "name": "Gamma_nadm_8",
+     "latex": "\\Gamma_{0,\\rm nadm}\\,[10^{-8}\\,{\\rm Mpc}^{-1}]",
+     "min": 0.0,
+     "max": 10.0
+    }
+   ],
+   "replaces": [],
+   "dropped": [],
+   "n_extra": 2,
+   "notes": [
+    "the Olympics give N_idr > 0 and no range for Gamma_0: N_idr in [0, 1] as the World Cup's SIDR; Gamma_0 in [0, 1e-7]/Mpc, flat, five times their (2.4 +- 1.4) x 1e-8 above the mean",
+    "all of the dark matter interacts (f_idm_dr = 1), as in the Olympics' model"
+   ],
+   "blocked": null,
+   "status": "done",
+   "evidence": {
+    "network": 14,
+    "bridge": -2947.2322596179656,
+    "bridge_spread": 0.005744991945065874,
+    "modes": 1,
+    "boost_error_rms": 0.10424747213801573,
+    "history": {
+     "5": -2948.851,
+     "6": -2947.404,
+     "7": -2947.322,
+     "8": -2947.249,
+     "9": -2947.27,
+     "10": -2947.25,
+     "11": -2947.267,
+     "12": -2947.261,
+     "13": -2947.243,
+     "14": -2947.232
+    },
+    "settling": 0.011735774632036953,
+    "H0": [
+     69.6468734741211,
+     0.5277271866798401
+    ],
+    "correction": {
+     "value": 0.005942038870315969,
+     "error": 0.004768999903672124
+    },
+    "lnZ": -2947.2263175790954,
+    "lnZ_err": 0.013909590171678624
+   },
+   "best_fit": {
+    "chi2": 5794.724559446069,
+    "start": "train1",
+    "log": "minimise_xmas_09_nadm_7366114.json",
+    "evaluations": 912,
+    "params": {
+     "omega_b": 0.022674490550123116,
+     "omega_cdm": 0.12033097568062327,
+     "H0": 69.63344267104462,
+     "logA": 3.067274220738684,
+     "n_s": 0.9784054043021955,
+     "tau_reio": 0.06929366692565939,
+     "m_int": 0.06,
+     "N_idr": 0.17321126519027347,
+     "Gamma_nadm_8": 0.0,
+     "A_planck": 1.0020561121918676,
+     "amp_143": 5.8024914995357495,
+     "amp_217": 7.523318845919692,
+     "amp_143x217": 3.702508603485624e-05,
+     "n_143": 4.4695349497247764e-05,
+     "n_217": 2.278408466855513,
+     "n_143x217": 2.786191750268666,
+     "calTE": 0.9956365216953017,
+     "calEE": 0.9955524056386595,
+     "P_act": 1.0032532728452845,
+     "Tcal": 0.9990497944081201,
+     "Ecal": 1.0089860166762925,
+     "Mb": -19.37192753793437
+    },
+    "per_likelihood": {
+     "planck_2018_lowl.TT": 21.354,
+     "planck_2018_lowl.EE_sroll2": 393.67,
+     "planck_NPIPE_highl_CamSpec.TTTEEE": 3571.877,
+     "act_lite_trimmed.ACTDR6CMBonlyTrimmed": 165.389,
+     "candl.interface.CandlCobayaLikelihood": 162.253,
+     "act_dr6_lenslike.ACTDR6LensLike": 19.816,
+     "muse3glike.cobaya.spt3g_2yr_delensed_ee_optimal_pp_muse": 22.222,
+     "bao.desi_dr2.desi_bao_all": 10.371,
+     "sn.pantheonplus": 1407.238
+    },
+    "SH0ES": 19.401590232003613
+   },
+   "vs_lcdm": {
+    "dchi2": -5.6,
+    "dAIC": -1.6,
+    "lnB": -0.7,
+    "lnB_err": 0.02
+   }
+  },
+  {
+   "door": 10,
+   "slug": "gpede",
+   "title": "Generalised emergent dark energy (GPEDE)",
+   "group": "L",
+   "source": "H0 Olympics 2.5.3",
+   "classpp": "165c444e",
+   "client": "4b3626e",
+   "run": "xmas_10_gpede",
+   "results_dir": "20261201_093756_xmas_10_gpede",
+   "parameters": [
+    {
+     "name": "Delta_pede",
+     "latex": "\\Delta",
+     "min": 0.0,
+     "max": 3.0
+    }
+   ],
+   "replaces": [],
+   "dropped": [],
+   "n_extra": 1,
+   "notes": [
+    "the Olympics impose only Delta >= 0: Delta in [0, 3] is ours (1 is PEDE, 0 LambdaCDM)"
+   ],
+   "blocked": null,
+   "status": "done",
+   "evidence": {
+    "network": 14,
+    "bridge": -2946.3288781032848,
+    "bridge_spread": 0.0032161441219482074,
+    "modes": 1,
+    "boost_error_rms": 0.04095852926783059,
+    "history": {
+     "5": -2947.074,
+     "6": -2946.433,
+     "7": -2946.326,
+     "8": -2946.336,
+     "9": -2946.336,
+     "10": -2946.311,
+     "11": -2946.31,
+     "12": -2946.332,
+     "13": -2946.329,
+     "14": -2946.329
+    },
+    "settling": 0.0014403595506545567,
+    "H0": [
+     69.51876831054688,
+     0.5053560733795166
+    ],
+    "correction": {
+     "value": -0.0018164277195973355,
+     "error": 0.001303314021536257
+    },
+    "lnZ": -2946.330694531004,
+    "lnZ_err": 0.0037572391575513013
+   },
+   "best_fit": {
+    "chi2": 5796.0515904807335,
+    "start": "train1",
+    "log": "minimise_xmas_10_gpede_7357371.json",
+    "evaluations": 3111,
+    "params": {
+     "omega_b": 0.0224714439832412,
+     "omega_cdm": 0.11800173763097081,
+     "H0": 69.50208800565387,
+     "logA": 3.062836270853599,
+     "n_s": 0.9735432388900661,
+     "tau_reio": 0.06503050960578546,
+     "m_int": 0.06,
+     "Delta_pede": 0.2825423452574057,
+     "A_planck": 1.001631563857014,
+     "amp_143": 5.808571378701556,
+     "amp_217": 8.385098628447473,
+     "amp_143x217": 3.702508603485624e-05,
+     "n_143": 4.4695349497247764e-05,
+     "n_217": 2.4690183841696065,
+     "n_143x217": 2.302231494437503,
+     "calTE": 0.9953489813461435,
+     "calEE": 0.996568000530921,
+     "P_act": 1.0023318718343797,
+     "Tcal": 0.9989083661653166,
+     "Ecal": 1.007330651924706,
+     "Mb": -19.38402255884551
+    },
+    "per_likelihood": {
+     "planck_2018_lowl.TT": 21.992,
+     "planck_2018_lowl.EE_sroll2": 391.894,
+     "planck_NPIPE_highl_CamSpec.TTTEEE": 3569.487,
+     "act_lite_trimmed.ACTDR6CMBonlyTrimmed": 158.625,
+     "candl.interface.CandlCobayaLikelihood": 162.059,
+     "act_dr6_lenslike.ACTDR6LensLike": 19.552,
+     "muse3glike.cobaya.spt3g_2yr_delensed_ee_optimal_pp_muse": 21.692,
+     "bao.desi_dr2.desi_bao_all": 12.644,
+     "sn.pantheonplus": 1413.706
+    },
+    "SH0ES": 23.548574659018765
+   },
+   "vs_lcdm": {
+    "dchi2": -4.27,
+    "dAIC": -2.27,
+    "lnB": 0.19,
+    "lnB_err": 0.02
+   }
+  },
+  {
+   "door": 11,
+   "slug": "idm_de",
+   "title": "Interacting dark matter and dark energy",
+   "group": "L",
+   "source": "World Cup 2.13",
+   "classpp": "165c444e",
+   "client": "4b3626e",
+   "run": "xmas_11_idm_de",
+   "results_dir": "20261201_085942_xmas_11_idm_de",
+   "parameters": [
+    {
+     "name": "xi_ide",
+     "latex": "\\xi_{\\rm ide}",
+     "min": -2.0,
+     "max": 0.0
+    }
+   ],
+   "replaces": [
+    {
+     "base": "omega_cdm",
+     "name": "omega_idm_eff"
+    }
+   ],
+   "dropped": [],
+   "n_extra": 1,
+   "notes": [
+    "omega_idm_eff takes omega_cdm's place and box, as the World Cup samples it",
+    "the World Cup cuts the region where the dark-matter perturbations grow exponentially with a sharp prior printed xi < 3 Omega_idm/Omega_ide, which no xi <= 0 violates. We impose the cut it describes, -xi < 3 Omega_idm/Omega_ide with today's densities: the coupling's source -xi H rho_ide/rho_idm in the dark-matter density equation stays below 3H. It also removes every point whose dark matter today would be negative. Inside the box [-2, 0] a point outside the cut counts as zero likelihood (Cobaya does not renormalise an external prior). The World Cup's posterior on this data, xi > -0.21 (95%), lies inside it"
+   ],
+   "blocked": null,
+   "status": "done",
+   "evidence": {
+    "network": 20,
+    "bridge": -2946.7138202087685,
+    "bridge_spread": 0.0029054360203516582,
+    "modes": 1,
+    "boost_error_rms": 0.03381731236646459,
+    "history": {
+     "11": -2947.949,
+     "12": -2946.855,
+     "13": -2946.715,
+     "14": -2946.748,
+     "15": -2946.727,
+     "16": -2946.713,
+     "17": -2946.719,
+     "18": -2946.722,
+     "19": -2946.714,
+     "20": -2946.714
+    },
+    "settling": 0.003937308200798736,
+    "H0": [
+     69.52283477783203,
+     0.48810696601867676
+    ],
+    "correction": {
+     "value": 0.0008897733453245849,
+     "error": 0.0021059060876573573
+    },
+    "lnZ": -2946.712930435423,
+    "lnZ_err": 0.005327175122564132
+   },
+   "best_fit": {
+    "chi2": 5796.057724731961,
+    "start": "train1",
+    "log": "minimise_xmas_11_idm_de_7374710.json",
+    "evaluations": 1649,
+    "params": {
+     "omega_b": 0.022468280407041814,
+     "omega_idm_eff": 0.11792639672999203,
+     "H0": 69.50798314277307,
+     "logA": 3.062704296708117,
+     "n_s": 0.9737755943429282,
+     "tau_reio": 0.06498660987360363,
+     "m_int": 0.06,
+     "xi_ide": -0.12940713141966892,
+     "A_planck": 1.0017152598001053,
+     "amp_143": 5.808503697409605,
+     "amp_217": 7.8854833409006995,
+     "amp_143x217": 3.702508603485624e-05,
+     "n_143": 4.4695349497247744e-05,
+     "n_217": 2.3531807016452904,
+     "n_143x217": 2.2711031566707263,
+     "calTE": 0.9953638925554252,
+     "calEE": 0.9966802659129406,
+     "P_act": 1.0023518569351533,
+     "Tcal": 0.9989654333949235,
+     "Ecal": 1.0073683656034293,
+     "Mb": -19.384035836369964
+    },
+    "per_likelihood": {
+     "planck_2018_lowl.TT": 22.103,
+     "planck_2018_lowl.EE_sroll2": 391.876,
+     "planck_NPIPE_highl_CamSpec.TTTEEE": 3569.317,
+     "act_lite_trimmed.ACTDR6CMBonlyTrimmed": 158.761,
+     "candl.interface.CandlCobayaLikelihood": 162.068,
+     "act_dr6_lenslike.ACTDR6LensLike": 19.571,
+     "muse3glike.cobaya.spt3g_2yr_delensed_ee_optimal_pp_muse": 21.469,
+     "bao.desi_dr2.desi_bao_all": 12.607,
+     "sn.pantheonplus": 1413.854
+    },
+    "SH0ES": 23.553347617525418
+   },
+   "vs_lcdm": {
+    "dchi2": -4.27,
+    "dAIC": -2.27,
+    "lnB": -0.19,
+    "lnB_err": 0.02
+   }
+  },
+  {
+   "door": 12,
+   "slug": "clumping",
+   "title": "Baryon clumping from primordial magnetic fields (M1)",
+   "group": "M",
+   "source": "H0 Olympics 2.4.1",
+   "classpp": "165c444e",
+   "client": "4b3626e",
+   "run": "xmas_12_clumping",
+   "results_dir": "20261201_202659_xmas_12_clumping",
+   "parameters": [
+    {
+     "name": "baryon_clumping_b",
+     "latex": "b",
+     "min": 0.0,
+     "max": 1.0
+    }
+   ],
+   "replaces": [],
+   "dropped": [],
+   "n_extra": 1,
+   "notes": [
+    "the Olympics give no range for b: [0, 1] is ours",
+    "RECFAST, the only recombination code the three zones run with (calibrated to CosmoRec, as HyRec is in every other run)"
+   ],
+   "blocked": null,
+   "status": "done",
+   "evidence": {
+    "network": 15,
+    "bridge": -2939.4729716809356,
+    "bridge_spread": 0.0031698530546613608,
+    "modes": 1,
+    "boost_error_rms": 0.04245175536141367,
+    "history": {
+     "6": -2940.014,
+     "7": -2939.623,
+     "8": -2939.511,
+     "9": -2939.499,
+     "10": -2939.481,
+     "11": -2939.489,
+     "12": -2939.505,
+     "13": -2939.483,
+     "14": -2939.495,
+     "15": -2939.473
+    },
+    "settling": 0.009191078565111102,
+    "H0": [
+     69.71027374267578,
+     0.39202308654785156
+    ],
+    "correction": {
+     "value": -0.0028468247101853805,
+     "error": 0.0014926118688072568
+    },
+    "lnZ": -2939.4758185056457,
+    "lnZ_err": 0.009836248460113998
+   },
+   "best_fit": {
+    "chi2": 5785.340499416357,
+    "start": "network",
+    "log": "minimise_xmas_12_clumping_7357377.json",
+    "evaluations": 1360,
+    "params": {
+     "omega_b": 0.02238509911410997,
+     "omega_cdm": 0.12077951927811309,
+     "H0": 69.63986525388634,
+     "logA": 3.050320041704852,
+     "n_s": 0.9635839781613024,
+     "tau_reio": 0.05877927251649965,
+     "m_int": 0.06,
+     "baryon_clumping_b": 0.345833725638249,
+     "A_planck": 1.0010053865494841,
+     "amp_143": 5.942028579780588,
+     "amp_217": 7.330429812450507,
+     "amp_143x217": 3.702508603485624e-05,
+     "n_143": 0.03549341647509266,
+     "n_217": 2.216921569910281,
+     "n_143x217": 1.9872456210484855,
+     "calTE": 0.9952702701017425,
+     "calEE": 0.999866107394968,
+     "P_act": 1.0010632961401402,
+     "Tcal": 0.9983918880203777,
+     "Ecal": 1.0049140781146617,
+     "Mb": -19.371643021972584
+    },
+    "per_likelihood": {
+     "planck_2018_lowl.TT": 23.883,
+     "planck_2018_lowl.EE_sroll2": 390.224,
+     "planck_NPIPE_highl_CamSpec.TTTEEE": 3568.428,
+     "act_lite_trimmed.ACTDR6CMBonlyTrimmed": 160.139,
+     "candl.interface.CandlCobayaLikelihood": 164.393,
+     "act_dr6_lenslike.ACTDR6LensLike": 19.772,
+     "muse3glike.cobaya.spt3g_2yr_delensed_ee_optimal_pp_muse": 21.142,
+     "bao.desi_dr2.desi_bao_all": 10.291,
+     "sn.pantheonplus": 1407.174
+    },
+    "SH0ES": 19.308870593672303
+   },
+   "vs_lcdm": {
+    "dchi2": -14.98,
+    "dAIC": -12.98,
+    "lnB": 7.05,
+    "lnB_err": 0.02
+   }
+  },
+  {
+   "door": 13,
+   "slug": "nede",
+   "title": "Cold new early dark energy",
+   "group": "E",
+   "source": "World Cup 2.2 (H0 Olympics 2.4.5)",
+   "classpp": "165c444e",
+   "client": "4b3626e",
+   "run": "xmas_13_nede",
+   "results_dir": "20261201_061752_xmas_13_nede",
+   "parameters": [
+    {
+     "name": "f_NEDE",
+     "latex": "f_{\\rm NEDE}",
+     "min": 0.0001,
+     "max": 0.3
+    },
+    {
+     "name": "log10_z_c_NEDE",
+     "latex": "\\log_{10} z_c",
+     "min": 2.8,
+     "max": 3.7
+    },
+    {
+     "name": "w_NEDE",
+     "latex": "w_{\\rm NEDE}",
+     "min": 0.3333333333333333,
+     "max": 1.0
+    },
+    {
+     "name": "Omega_trigger_NEDE",
+     "latex": "\\Omega_\\phi",
+     "min": 0.0,
+     "max": 0.3
+    }
+   ],
+   "replaces": [],
+   "dropped": [],
+   "n_extra": 4,
+   "notes": [
+    "the World Cup's four parameters and priors (3w in [1, 3]): the trigger field is an ultra-light axion that oscillates as fuzzy dark matter after the transition, and Omega_phi is its density today (CLASS++ #523); Omega_phi = 0 is the Olympics' three-parameter model",
+    "f_NEDE from 1e-4, not 0: CLASS++ requires f_NEDE > 0"
+   ],
+   "blocked": null,
+   "status": "done",
+   "evidence": {
+    "network": 16,
+    "bridge": -2939.2613705828458,
+    "bridge_spread": 0.012523334985242237,
+    "modes": 1,
+    "boost_error_rms": 0.0786830407445853,
+    "history": {
+     "7": -2940.083,
+     "8": -2939.414,
+     "9": -2939.308,
+     "10": -2939.262,
+     "11": -2939.268,
+     "12": -2939.267,
+     "13": -2939.267,
+     "14": -2939.262,
+     "15": -2939.245,
+     "16": -2939.261
+    },
+    "settling": 0.007629822848992253,
+    "H0": [
+     72.11843872070312,
+     0.6918824315071106
+    ],
+    "correction": {
+     "value": -0.0008751679793661538,
+     "error": 0.0030562119306738107
+    },
+    "lnZ": -2939.262245750825,
+    "lnZ_err": 0.01497960437477537
+   },
+   "best_fit": {
+    "chi2": 5768.187247409403,
+    "start": "network",
+    "log": "minimise_xmas_13_nede_7357380.json",
+    "evaluations": 1058,
+    "params": {
+     "omega_b": 0.022748032034287637,
+     "omega_cdm": 0.129993437602404,
+     "H0": 72.03740350655266,
+     "logA": 3.0749938899511076,
+     "n_s": 0.9871918011950263,
+     "tau_reio": 0.05986537094089646,
+     "m_int": 0.06017190766871183,
+     "f_NEDE": 0.13951701750513065,
+     "log10_z_c_NEDE": 3.442639943828475,
+     "w_NEDE": 0.8455586747897074,
+     "Omega_trigger_NEDE": 0.00044901906444219864,
+     "A_planck": 1.0007978897624072,
+     "amp_143": 16.21486456633556,
+     "amp_217": 15.376663569312292,
+     "amp_143x217": 10.350246449947083,
+     "n_143": 0.5910196112383882,
+     "n_217": 1.2080853652003427,
+     "n_143x217": 1.0630631579083922,
+     "calTE": 0.9953711972655601,
+     "calEE": 1.0013145660624923,
+     "P_act": 1.0043503591202942,
+     "Tcal": 0.9979825240098655,
+     "Ecal": 1.0100497491889973,
+     "Mb": -19.299710539181664
+    },
+    "per_likelihood": {
+     "planck_2018_lowl.TT": 21.417,
+     "planck_2018_lowl.EE_sroll2": 390.514,
+     "planck_NPIPE_highl_CamSpec.TTTEEE": 3568.031,
+     "act_lite_trimmed.ACTDR6CMBonlyTrimmed": 161.066,
+     "candl.interface.CandlCobayaLikelihood": 164.97,
+     "act_dr6_lenslike.ACTDR6LensLike": 20.667,
+     "muse3glike.cobaya.spt3g_2yr_delensed_ee_optimal_pp_muse": 20.416,
+     "bao.desi_dr2.desi_bao_all": 10.493,
+     "sn.pantheonplus": 1406.973
+    },
+    "SH0ES": 2.992969095530518
+   },
+   "vs_lcdm": {
+    "dchi2": -32.14,
+    "dAIC": -24.14,
+    "lnB": 7.26,
+    "lnB_err": 0.02
+   }
+  },
+  {
+   "door": 14,
+   "slug": "dcdm",
+   "title": "A fraction of dark matter decaying to dark radiation",
+   "group": "L",
+   "source": "H0 Olympics 2.5.4",
+   "classpp": "48ac52d5",
+   "client": "d11e53e",
+   "run": "xmas_14_dcdm",
+   "results_dir": "20261203_022947_xmas_14_dcdm",
+   "parameters": [
+    {
+     "name": "f_dcdm",
+     "latex": "f_{\\rm dcdm}",
+     "min": 0.0,
+     "max": 1.0
+    },
+    {
+     "name": "Gamma_dcdm",
+     "latex": "\\Gamma_{\\rm dcdm}\\,[{\\rm km\\,s^{-1}Mpc^{-1}}]",
+     "min": 0.0,
+     "max": 100.0
+    }
+   ],
+   "replaces": [
+    {
+     "base": "omega_cdm",
+     "name": "omega_dm"
+    }
+   ],
+   "dropped": [],
+   "n_extra": 2,
+   "notes": [
+    "omega_dm, the dark matter before any decay, takes omega_cdm's box"
+   ],
+   "blocked": null,
+   "status": "done",
+   "evidence": {
+    "network": 15,
+    "bridge": -2949.2809169563966,
+    "bridge_spread": 0.03169534755724187,
+    "modes": 1,
+    "boost_error_rms": 0.058008222749068056,
+    "history": {
+     "6": -2950.402,
+     "7": -2949.473,
+     "8": -2949.29,
+     "9": -2949.301,
+     "10": -2949.298,
+     "11": -2949.279,
+     "12": -2949.281,
+     "13": -2949.294,
+     "14": -2949.291,
+     "15": -2949.281
+    },
+    "settling": 0.005480481411353251,
+    "H0": [
+     68.55699920654297,
+     0.24363049864768982
+    ],
+    "correction": {
+     "value": -0.003274546317542537,
+     "error": 0.002830361112849009
+    },
+    "lnZ": -2949.2841915027143,
+    "lnZ_err": 0.03228996248532467
+   },
+   "best_fit": {
+    "chi2": 5800.322024152094,
+    "start": "train2",
+    "log": "minimise_xmas_14_dcdm_7366117.json",
+    "evaluations": 1482,
+    "params": {
+     "omega_b": 0.022521836762548122,
+     "omega_dm": 0.11702539540332967,
+     "H0": 68.59081398034938,
+     "logA": 3.070999135933274,
+     "n_s": 0.9754753800365574,
+     "tau_reio": 0.06962935332939152,
+     "m_int": 0.06,
+     "f_dcdm": 0.0,
+     "Gamma_dcdm": 3.693767133782335,
+     "A_planck": 1.0022164773105509,
+     "amp_143": 5.813570489559356,
+     "amp_217": 7.560660050859559,
+     "amp_143x217": 3.702508603485624e-05,
+     "n_143": 4.4695349497247764e-05,
+     "n_217": 2.2692766355816416,
+     "n_143x217": 2.1729738203855122,
+     "calTE": 0.9956893354788457,
+     "calEE": 0.9974399477574329,
+     "P_act": 1.0024596308889282,
+     "Tcal": 0.9992835816172284,
+     "Ecal": 1.0075652723375221,
+     "Mb": -19.403503611371043
+    },
+    "per_likelihood": {
+     "planck_2018_lowl.TT": 21.878,
+     "planck_2018_lowl.EE_sroll2": 393.901,
+     "planck_NPIPE_highl_CamSpec.TTTEEE": 3569.312,
+     "act_lite_trimmed.ACTDR6CMBonlyTrimmed": 159.605,
+     "candl.interface.CandlCobayaLikelihood": 163.364,
+     "act_dr6_lenslike.ACTDR6LensLike": 19.521,
+     "muse3glike.cobaya.spt3g_2yr_delensed_ee_optimal_pp_muse": 22.915,
+     "bao.desi_dr2.desi_bao_all": 10.597,
+     "sn.pantheonplus": 1407.08
+    },
+    "SH0ES": 31.07179291594787
+   },
+   "vs_lcdm": {
+    "dchi2": -0.0,
+    "dAIC": 4.0,
+    "lnB": -2.76,
+    "lnB_err": 0.04
+   }
+  },
+  {
+   "door": 15,
+   "slug": "wzdr",
+   "title": "Wess-Zumino dark radiation",
+   "group": "R",
+   "source": "World Cup 2.9",
+   "classpp": "165c444e",
+   "client": "4b3626e",
+   "run": "xmas_15_wzdr",
+   "results_dir": "20261201_044953_xmas_15_wzdr",
+   "parameters": [
+    {
+     "name": "N_wzdr",
+     "latex": "N_{\\rm wzdr}",
+     "min": 0.01,
+     "max": 5.0
+    },
+    {
+     "name": "log10_zt_wzdr",
+     "latex": "\\log_{10} z_t",
+     "min": 4.0,
+     "max": 4.6
+    }
+   ],
+   "replaces": [],
+   "dropped": [],
+   "n_extra": 2,
+   "notes": [
+    "r_g = 8/7, the Wess-Zumino pair (CLASS++ #522); the World Cup prints 7/4"
+   ],
+   "blocked": null,
+   "status": "done",
+   "evidence": {
+    "network": 14,
+    "bridge": -2943.622673650932,
+    "bridge_spread": 0.01160666876078253,
+    "modes": 1,
+    "boost_error_rms": 0.03719745499108857,
+    "history": {
+     "5": -2943.684,
+     "6": -2943.692,
+     "7": -2943.659,
+     "8": -2943.642,
+     "9": -2943.624,
+     "10": -2943.626,
+     "11": -2943.624,
+     "12": -2943.626,
+     "13": -2943.631,
+     "14": -2943.623
+    },
+    "settling": 0.003389330495040419,
+    "H0": [
+     70.21459197998047,
+     0.5766498446464539
+    ],
+    "correction": {
+     "value": 0.003174850503425475,
+     "error": 0.0023372363502446015
+    },
+    "lnZ": -2943.6194988004286,
+    "lnZ_err": 0.012315234252097712
+   },
+   "best_fit": {
+    "chi2": 5787.545218522698,
+    "start": "network",
+    "log": "minimise_xmas_15_wzdr_7357386.json",
+    "evaluations": 2014,
+    "params": {
+     "omega_b": 0.022684024974390912,
+     "omega_cdm": 0.1226175176395141,
+     "H0": 70.24198332640096,
+     "logA": 3.0678740560431197,
+     "n_s": 0.983744060445964,
+     "tau_reio": 0.06723194898975236,
+     "m_int": 0.06,
+     "N_wzdr": 0.30734431232670945,
+     "log10_zt_wzdr": 4.245927139034841,
+     "A_planck": 1.0018897923196082,
+     "amp_143": 5.807267321797674,
+     "amp_217": 7.827602169116316,
+     "amp_143x217": 3.702508603485624e-05,
+     "n_143": 4.4695349497247744e-05,
+     "n_217": 2.355568269755292,
+     "n_143x217": 2.541696781552423,
+     "calTE": 0.9965462594772572,
+     "calEE": 0.9966387044053463,
+     "P_act": 1.0034647032546697,
+     "Tcal": 0.9989849942958922,
+     "Ecal": 1.0096471666972089,
+     "Mb": -19.35354145790656
+    },
+    "per_likelihood": {
+     "planck_2018_lowl.TT": 20.881,
+     "planck_2018_lowl.EE_sroll2": 392.608,
+     "planck_NPIPE_highl_CamSpec.TTTEEE": 3572.898,
+     "act_lite_trimmed.ACTDR6CMBonlyTrimmed": 165.627,
+     "candl.interface.CandlCobayaLikelihood": 161.517,
+     "act_dr6_lenslike.ACTDR6LensLike": 20.237,
+     "muse3glike.cobaya.spt3g_2yr_delensed_ee_optimal_pp_muse": 21.48,
+     "bao.desi_dr2.desi_bao_all": 10.314,
+     "sn.pantheonplus": 1407.235
+    },
+    "SH0ES": 13.866371410118393
+   },
+   "vs_lcdm": {
+    "dchi2": -12.78,
+    "dAIC": -8.78,
+    "lnB": 2.9,
+    "lnB_err": 0.02
+   }
+  },
+  {
+   "door": 16,
+   "slug": "sinu",
+   "title": "Self-interacting neutrinos",
+   "group": "R",
+   "source": "arXiv:2611.13756 (H0 Olympics 2.3.5)",
+   "classpp": "165c444e",
+   "client": "f00bce4",
+   "run": "xmas_16_sinu",
+   "results_dir": "20261202_064825_xmas_16_sinu",
+   "parameters": [
+    {
+     "name": "logGeff",
+     "latex": "\\log_{10}(G_{\\rm eff}\\,{\\rm MeV}^2)",
+     "min": -5.5,
+     "max": -0.8
+    }
+   ],
+   "replaces": [],
+   "dropped": [],
+   "n_extra": 1,
+   "notes": [
+    "the model and prior of our own paper on this data (arXiv:2611.13756): all three neutrinos interact, from no interaction (-5.5) through both modes; the Olympics' version adds free N_ur and stays in the strong mode"
+   ],
+   "blocked": null,
+   "status": "done",
+   "evidence": {
+    "network": 16,
+    "bridge": -2945.487050436947,
+    "bridge_spread": 0.02892739104382412,
+    "modes": 2,
+    "boost_error_rms": 0.06132956275173801,
+    "history": {
+     "7": -2947.357,
+     "8": -2945.665,
+     "9": -2945.521,
+     "10": -2945.516,
+     "11": -2945.512,
+     "12": -2945.485,
+     "13": -2945.504,
+     "14": -2945.487,
+     "15": -2945.472,
+     "16": -2945.487
+    },
+    "settling": 0.007274844335374262,
+    "correction_unavailable": "unreliable region-cell mixture weights (cells [0, 1])",
+    "H0": [
+     68.73226928710938,
+     0.33584490418434143
+    ],
+    "correction": null,
+    "lnZ": -2945.487050436947,
+    "lnZ_err": 0.029828129554268785
+   },
+   "best_fit": {
+    "chi2": 5796.1257836077975,
+    "start": "train1",
+    "log": "minimise_xmas_16_sinu_7357389.json",
+    "evaluations": 1462,
+    "params": {
+     "omega_b": 0.02246861531857904,
+     "omega_cdm": 0.11749440442964373,
+     "H0": 68.79120046705252,
+     "logA": 3.0227944400401436,
+     "n_s": 0.9485464134162975,
+     "tau_reio": 0.05948425993751719,
+     "m_int": 0.06,
+     "logGeff": -2.4584021936876015,
+     "A_planck": 1.001422649823762,
+     "amp_143": 8.185568104170764,
+     "amp_217": 10.143260005463736,
+     "amp_143x217": 2.9553246109844036,
+     "n_143": 0.24976478839243227,
+     "n_217": 1.9797410593782927,
+     "n_143x217": 1.57267519565639,
+     "calTE": 0.996703493056561,
+     "calEE": 0.9988296221542742,
+     "P_act": 1.0025778143285577,
+     "Tcal": 0.9990449597292472,
+     "Ecal": 1.0071479598869983,
+     "Mb": -19.3975665795647
+    },
+    "per_likelihood": {
+     "planck_2018_lowl.TT": 25.55,
+     "planck_2018_lowl.EE_sroll2": 390.253,
+     "planck_NPIPE_highl_CamSpec.TTTEEE": 3570.563,
+     "act_lite_trimmed.ACTDR6CMBonlyTrimmed": 160.203,
+     "candl.interface.CandlCobayaLikelihood": 163.695,
+     "act_dr6_lenslike.ACTDR6LensLike": 19.281,
+     "muse3glike.cobaya.spt3g_2yr_delensed_ee_optimal_pp_muse": 19.887,
+     "bao.desi_dr2.desi_bao_all": 10.288,
+     "sn.pantheonplus": 1407.221
+    },
+    "SH0ES": 28.668718692779976
+   },
+   "vs_lcdm": {
+    "dchi2": -4.2,
+    "dAIC": -2.2,
+    "lnB": 1.03,
+    "lnB_err": 0.04
+   }
+  },
+  {
+   "door": 17,
+   "slug": "majoron",
+   "title": "Neutrinos coupled to a majoron",
+   "group": "R",
+   "source": "H0 Olympics 2.3.6",
+   "classpp": "165c444e",
+   "client": "4b3626e",
+   "run": "xmas_17_majoron",
+   "results_dir": "20261201_195547_xmas_17_majoron",
+   "parameters": [
+    {
+     "name": "log10_m_majoron",
+     "latex": "\\log_{10}(m_\\phi/{\\rm eV})",
+     "min": -1.0,
+     "max": 1.0
+    },
+    {
+     "name": "log10_Gamma_eff",
+     "latex": "\\log_{10}\\Gamma_{\\rm eff}",
+     "min": -2.0,
+     "max": 2.0
+    },
+    {
+     "name": "dN_ur",
+     "latex": "\\Delta N_{\\rm ur}",
+     "min": 0.0,
+     "max": 1.0
+    }
+   ],
+   "replaces": [],
+   "dropped": [
+    "m_int"
+   ],
+   "n_extra": 2,
+   "notes": [
+    "the neutrinos and the majoron are one massless fluid (Escudero and Witte): no neutrino mass, so this model has no sum m_nu and one base parameter fewer"
+   ],
+   "blocked": null,
+   "status": "done",
+   "evidence": {
+    "network": 17,
+    "bridge": -2936.6916534427332,
+    "bridge_spread": 0.022243161888706287,
+    "modes": 2,
+    "boost_error_rms": 0.08596396622318248,
+    "history": {
+     "8": -2937.76,
+     "9": -2936.866,
+     "10": -2936.754,
+     "11": -2936.699,
+     "12": -2936.709,
+     "13": -2936.692,
+     "14": -2936.696,
+     "15": -2936.702,
+     "16": -2936.681,
+     "17": -2936.692
+    },
+    "settling": 0.00857151257478663,
+    "correction_unavailable": "unreliable region-cell mixture weights (cells [0, 1])",
+    "H0": [
+     70.58374786376953,
+     0.5839870572090149
+    ],
+    "correction": null,
+    "lnZ": -2936.6916534427332,
+    "lnZ_err": 0.023837556053985926
+   },
+   "best_fit": {
+    "chi2": 5774.992491668015,
+    "start": "train1",
+    "log": "minimise_xmas_17_majoron_7357392.json",
+    "evaluations": 532,
+    "params": {
+     "omega_b": 0.022622870129508,
+     "omega_cdm": 0.12434966122168371,
+     "H0": 70.80638302520502,
+     "logA": 3.0690832390575493,
+     "n_s": 0.9861177089160892,
+     "tau_reio": 0.0614092202108223,
+     "log10_m_majoron": 0.914638771143732,
+     "log10_Gamma_eff": -1.4503462892674395,
+     "dN_ur": 0.32391225575809035,
+     "A_planck": 1.0007013488776655,
+     "amp_143": 5.856897030027292,
+     "amp_217": 7.965441173187365,
+     "amp_143x217": 0.0820113572842808,
+     "n_143": 4.4695349497247744e-05,
+     "n_217": 2.3486836380780383,
+     "n_143x217": 1.7252024882380228,
+     "calTE": 0.997448559941118,
+     "calEE": 1.002150355589027,
+     "P_act": 1.0036906961191212,
+     "Tcal": 0.9980031900751405,
+     "Ecal": 1.0097361347407452,
+     "Mb": -19.337337622307803
+    },
+    "per_likelihood": {
+     "planck_2018_lowl.TT": 20.974,
+     "planck_2018_lowl.EE_sroll2": 390.83,
+     "planck_NPIPE_highl_CamSpec.TTTEEE": 3570.946,
+     "act_lite_trimmed.ACTDR6CMBonlyTrimmed": 158.992,
+     "candl.interface.CandlCobayaLikelihood": 162.869,
+     "act_dr6_lenslike.ACTDR6LensLike": 20.806,
+     "muse3glike.cobaya.spt3g_2yr_delensed_ee_optimal_pp_muse": 21.035,
+     "bao.desi_dr2.desi_bao_all": 10.504,
+     "sn.pantheonplus": 1407.782
+    },
+    "SH0ES": 9.75697467288568
+   },
+   "vs_lcdm": {
+    "dchi2": -25.33,
+    "dAIC": -21.33,
+    "lnB": 9.83,
+    "lnB_err": 0.03
+   }
+  },
+  {
+   "door": 18,
+   "slug": "dcdm_wdm",
+   "title": "Dark matter decaying to warm dark matter and dark radiation",
+   "group": "L",
+   "source": "H0 Olympics 2.5.5",
+   "classpp": "c7c3d197",
+   "client": "bfe5079",
+   "run": "xmas_18_dcdm_wdm",
+   "results_dir": "20261204_084724_xmas_18_dcdm_wdm",
+   "parameters": [
+    {
+     "name": "log10_Gamma_ddm",
+     "latex": "\\log_{10}(\\Gamma\\,[{\\rm km\\,s^{-1}Mpc^{-1}}])",
+     "min": -1.0,
+     "max": 4.0
+    },
+    {
+     "name": "log10_epsilon",
+     "latex": "\\log_{10}\\varepsilon",
+     "min": -4.0,
+     "max": -0.30103
+    }
+   ],
+   "replaces": [
+    {
+     "base": "omega_cdm",
+     "name": "omega_dm"
+    }
+   ],
+   "dropped": [],
+   "n_extra": 2,
+   "notes": [
+    "all of the dark matter decays (the Olympics' two parameters); omega_dm, its abundance before the decays, takes omega_cdm's box"
+   ],
+   "blocked": null,
+   "status": "done",
+   "evidence": {
+    "network": 20,
+    "bridge": -2945.7011427557513,
+    "bridge_spread": 0.013531212323122755,
+    "modes": 1,
+    "boost_error_rms": 0.1387820740283647,
+    "history": {
+     "11": -2946.019,
+     "12": -2945.571,
+     "13": -2945.733,
+     "14": -2945.693,
+     "15": -2945.691,
+     "16": -2945.689,
+     "17": -2945.678,
+     "18": -2945.7,
+     "19": -2945.692,
+     "20": -2945.701
+    },
+    "settling": 0.003868018017913933,
+    "H0": [
+     68.65079498291016,
+     0.26355990767478943
+    ],
+    "correction": {
+     "value": 0.0001767052372283473,
+     "error": 0.005033621956314507
+    },
+    "lnZ": -2945.700966050514,
+    "lnZ_err": 0.014946324642514207
+   },
+   "best_fit": {
+    "chi2": 5792.941434004995,
+    "start": "train2",
+    "log": "minimise_xmas_18_dcdm_wdm_7441713.json",
+    "evaluations": 2546,
+    "params": {
+     "omega_b": 0.022536170203150695,
+     "omega_dm": 0.11648100907300292,
+     "H0": 68.7981573276134,
+     "logA": 3.04726437170101,
+     "n_s": 0.9760526502411405,
+     "tau_reio": 0.059875453928121,
+     "m_int": 0.06,
+     "log10_Gamma_ddm": 1.8109042356192793,
+     "log10_epsilon": -2.8314895897520094,
+     "A_planck": 1.0007996075942949,
+     "amp_143": 5.82568712691345,
+     "amp_217": 8.726132526929245,
+     "amp_143x217": 0.047284909614136714,
+     "n_143": 4.4695349497247744e-05,
+     "n_217": 2.5272621702198728,
+     "n_143x217": 2.1085630550961185,
+     "calTE": 0.995829825093472,
+     "calEE": 0.9982117680768867,
+     "P_act": 1.0023054777886102,
+     "Tcal": 0.9981861203063437,
+     "Ecal": 1.0069743406266205,
+     "Mb": -19.398030603316307
+    },
+    "per_likelihood": {
+     "planck_2018_lowl.TT": 21.526,
+     "planck_2018_lowl.EE_sroll2": 390.367,
+     "planck_NPIPE_highl_CamSpec.TTTEEE": 3568.959,
+     "act_lite_trimmed.ACTDR6CMBonlyTrimmed": 158.674,
+     "candl.interface.CandlCobayaLikelihood": 163.3,
+     "act_dr6_lenslike.ACTDR6LensLike": 20.933,
+     "muse3glike.cobaya.spt3g_2yr_delensed_ee_optimal_pp_muse": 21.713,
+     "bao.desi_dr2.desi_bao_all": 10.347,
+     "sn.pantheonplus": 1407.707
+    },
+    "SH0ES": 28.85305335842538
+   },
+   "vs_lcdm": {
+    "dchi2": -7.38,
+    "dAIC": -3.38,
+    "lnB": 0.82,
+    "lnB_err": 0.02
+   }
+  },
+  {
+   "door": 19,
+   "slug": "drmd",
+   "title": "Dark radiation matter decoupling (DRMD)",
+   "group": "R",
+   "source": "World Cup 2.10",
+   "classpp": "5ac854db",
+   "client": "d11e53e",
+   "run": "xmas_19_drmd",
+   "results_dir": "20261203_150538_xmas_19_drmd",
+   "parameters": [
+    {
+     "name": "delta_Neff_drmd",
+     "latex": "\\Delta N_{\\rm eff}",
+     "min": 0.0,
+     "max": 3.0
+    },
+    {
+     "name": "f_idm_drmd",
+     "latex": "f_{\\rm idm}",
+     "min": 0.0,
+     "max": 1.0
+    },
+    {
+     "name": "log10_zstop",
+     "latex": "\\log_{10} z_{\\rm stop}",
+     "min": 2.0,
+     "max": 5.0
+    },
+    {
+     "name": "log10_G_over_aH",
+     "latex": "\\log_{10}(\\mathcal{G}/\\mathcal{H})_{\\rm ini}",
+     "min": 2.0,
+     "max": 14.0
+    }
+   ],
+   "replaces": [],
+   "dropped": [],
+   "n_extra": 4,
+   "notes": [
+    "the World Cup's four ranges; it fixes the fourth parameter at a value it does not give, and an unconstrained parameter does not change ln B, so it is sampled"
+   ],
+   "blocked": null,
+   "status": "done",
+   "evidence": {
+    "network": 18,
+    "bridge": -2949.986281805252,
+    "bridge_spread": 0.030501684507370386,
+    "modes": 4,
+    "boost_error_rms": 9.418185167485088,
+    "history": {
+     "9": -2951.394,
+     "10": -2949.506,
+     "11": -2949.991,
+     "12": -2950.041,
+     "13": -2950.018,
+     "14": -2949.974,
+     "15": -2950.064,
+     "16": -2950.046,
+     "17": -2950.015,
+     "18": -2949.986
+    },
+    "settling": 0.02439168669086695,
+    "correction_unavailable": "unreliable region-cell mixture weights (cells [0, 1, 2])",
+    "H0": [
+     70.01643371582031,
+     0.6002911925315857
+    ],
+    "correction": null,
+    "lnZ": -2949.986281805252,
+    "lnZ_err": 0.03905518067315237
+   },
+   "best_fit": {
+    "chi2": 5790.243474367034,
+    "start": "network",
+    "log": "minimise_xmas_19_drmd_7392338.json",
+    "evaluations": 713,
+    "params": {
+     "omega_b": 0.02277067157315883,
+     "omega_cdm": 0.12438753835429488,
+     "H0": 70.32708934972145,
+     "logA": 3.071749860709796,
+     "n_s": 0.9817695749199218,
+     "tau_reio": 0.07042229657088285,
+     "m_int": 0.06000004168242119,
+     "delta_Neff_drmd": 0.3359523804656588,
+     "f_idm_drmd": 0.01332319774416293,
+     "log10_zstop": 4.630536397975582,
+     "log10_G_over_aH": 9.743153416256071,
+     "A_planck": 1.002096328979013,
+     "amp_143": 5.8135989793867155,
+     "amp_217": 7.8964079406446235,
+     "amp_143x217": 3.702508603485624e-05,
+     "n_143": 4.469534949724776e-05,
+     "n_217": 2.370367056909573,
+     "n_143x217": 2.481458520600632,
+     "calTE": 0.9967230194738943,
+     "calEE": 0.9968692648597006,
+     "P_act": 1.0035987801426018,
+     "Tcal": 0.9992482123445607,
+     "Ecal": 1.0098456227414483,
+     "Mb": -19.34997895672912
+    },
+    "per_likelihood": {
+     "planck_2018_lowl.TT": 21.022,
+     "planck_2018_lowl.EE_sroll2": 394.278,
+     "planck_NPIPE_highl_CamSpec.TTTEEE": 3571.056,
+     "act_lite_trimmed.ACTDR6CMBonlyTrimmed": 168.177,
+     "candl.interface.CandlCobayaLikelihood": 162.406,
+     "act_dr6_lenslike.ACTDR6LensLike": 19.972,
+     "muse3glike.cobaya.spt3g_2yr_delensed_ee_optimal_pp_muse": 22.107,
+     "bao.desi_dr2.desi_bao_all": 10.831,
+     "sn.pantheonplus": 1406.542
+    },
+    "SH0ES": 12.901122151260207
+   },
+   "vs_lcdm": {
+    "dchi2": -10.08,
+    "dAIC": -2.08,
+    "lnB": -3.46,
+    "lnB_err": 0.04
+   }
+  }
+ ]
+}
